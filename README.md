@@ -25,7 +25,7 @@
 - 🛒 Автоматизирую e-commerce на Wildberries и Ozon (продавцы перестают ненавидеть понедельники)
 - 💸 Сделал [НеОтдам](https://neotdam.io) — AI-платформу, которая находит деньги, которые маркетплейс «забыл» вернуть продавцу
 - 📣 Участвую в разработке [ОХВАТ](https://ohvat.top) — маркетинговая ОС, которая заменяет команду из 5–7 человек (они не знают)
-- 🔌 Держу [Hubris](https://hubris.pw) — один OpenAI-совместимый ключ к 400+ моделям: оплата в рублях, VPN не нужен
+- 🔌 Держу [Hubris](https://hubris.pro) — один OpenAI-совместимый ключ к 400+ моделям: оплата в рублях
 - 📹 Снимаю туториалы на [YouTube](https://www.youtube.com/@Aimaginelife) — потому что «просто посмотри видос» работает лучше любой документации
 
 ---
@@ -44,7 +44,7 @@ I build **AI agents that don't get tired**, **n8n workflows that don't complain*
 - 🛒 E-commerce automation for Wildberries & Ozon (sellers stop hating Mondays)
 - 💸 Built [НеОтдам](https://neotdam.io) — AI platform that finds money the marketplace conveniently "forgot" to return
 - 📣 Co-developing [OHVAT](https://ohvat.top) — a marketing OS replacing a 5–7 person team (they don't know yet)
-- 🔌 Running [Hubris](https://hubris.pw) — one OpenAI-compatible key to 400+ models: pay in rubles, no VPN needed
+- 🔌 Running [Hubris](https://hubris.pro) — one OpenAI-compatible key to 400+ models: pay in rubles
 - 📹 Making tutorials on [YouTube](https://www.youtube.com/@Aimaginelife) — because "just watch the video" beats any documentation
 
 ---
@@ -55,7 +55,7 @@ I build **AI agents that don't get tired**, **n8n workflows that don't complain*
 |-----------------|--------------------------|
 | [🔴 НеОтдам](https://neotdam.io) | Возвращает деньги с маркетплейсов. AI сам всё находит — ты только радуешься / Recovers marketplace losses. AI finds everything — you just enjoy |
 | [📣 ОХВАТ](https://ohvat.top) | Контент + автопубликация в 60+ платформ. Как иметь SMM-отдел, но без SMM-отдела / Content + autopublish to 60+ platforms. Like having an SMM team without the SMM team |
-| [🔌 Hubris](https://hubris.pw) | Один OpenAI-совместимый ключ к 400+ LLM. Оплата в рублях, VPN не нужен / One OpenAI-compatible key to 400+ LLMs. Pay in rubles, no VPN |
+| [🔌 Hubris](https://hubris.pro) | Один OpenAI-совместимый ключ к 400+ LLM. Оплата в рублях / One OpenAI-compatible key to 400+ LLMs. Pay in rubles |
 | [👁 View](https://view.wildbots.ru) | Следит за вирусным контентом на YouTube / TikTok / Instagram пока ты занимаешься делами / Watches viral content trends while you do actual work |
 | [🎬 Vortex](https://vortex.wildbots.ru) | AI-режиссёр. Потому что у каждого должен быть личный режиссёр / AI video director. Because everyone deserves one |
 | [🔍 AuditAI](https://pdf.supabots.ru) | Находит дыры в воронке продаж. Жестоко, но честно / Finds holes in your sales funnel. Brutal but honest |
